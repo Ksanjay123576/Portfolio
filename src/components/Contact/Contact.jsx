@@ -15,7 +15,7 @@ function Contact() {
 
         <div className="contact-info">
           <p>
-            <strong>Email:</strong> sanjaysanjyo0300@gmail.com
+            <strong>Email:</strong> sanjaysanjuk9700@gmail.com
           </p>
 
           <p>
@@ -28,7 +28,7 @@ function Contact() {
         </div>
 
         <a
-          href="mailto:sanjaysanjyo0300@gmail.com"
+          href="mailto:sanjaysanjuk9700@gmail.com"
           className="contact-button"
         >
           Send Me an Email
