@@ -41,8 +41,8 @@ Set `featured: true` to render the card full-width in black.
 
 ## Deployment
 
-Pushing to `main` deploys the site automatically to GitHub Pages via
-`.github/workflows/deploy.yml`:
+Pushing to `main` builds the site and publishes `dist` to the `gh-pages`
+branch via `.github/workflows/deploy.yml`. GitHub Pages serves that branch at:
 
 `https://ksanjay123576.github.io/Portfolio/`
 

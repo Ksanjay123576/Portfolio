@@ -5,20 +5,27 @@ function Home() {
   return (
     <section className="home" id="home">
       <div className="home-content">
-        
+        <p className="home-eyebrow">PYTHON FULL STACK DEVELOPER</p>
 
-        <h1> Hii I'm Sanjay</h1>
+        <h1>Hii I'm Sanjay</h1>
 
         <h2>
-         Passionate <span>Python Full Stack Developer</span>
+          I build <span>fast, reliable web applications</span> that solve real
+          problems.
         </h2>
 
-        <p> I build responsive and user-friendly web applications using Python,
-            Django, React, and modern web technologies.
+        <p>
+          From Django REST APIs and secure authentication to responsive React
+          interfaces, I turn ideas into products that are clean, scalable and
+          easy to use.
         </p>
 
+        <a href="#projects" className="home-project-link">
+          Currently building Crestline — an AI career platform&nbsp;→
+        </a>
+
         <a href="#contact" className="contact-button">
-         Contact Me
+          Contact Me
         </a>
       </div>
 
